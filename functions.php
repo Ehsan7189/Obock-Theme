@@ -22,3 +22,14 @@ function obock_setup() {
 	]);
 }
 add_action("after_setup_theme", "obock_setup");
+
+function obock_scripts() {
+	wp_enqueue_style(
+		'obock-style'
+		, get_stylesheet_uri()
+		,[]
+		,wp_get_theme()->get('Version')
+	);
+}
+
+add_action("wp_enqueue_scripts", "obock_scripts");
