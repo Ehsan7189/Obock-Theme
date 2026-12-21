@@ -14,6 +14,13 @@ function obock_setup() {
 		 'style',
 		 'caption'
     ]);
+	add_theme_support( "custom-logo", [
+		"width"      => 80,
+		"height"     => 240,
+		"flex-height"     => true,
+		"flex-width"     => true,
+	]);
+
 
 
 }
