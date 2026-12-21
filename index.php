@@ -1,17 +1,16 @@
-<!doctype html>
-<html <?php language_attributes(); ?>>
-<head>
-    <meta charset="<?php bloginfo( 'charset' ); ?>">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <?php wp_head(); ?>
-</head>
-<body <?php body_class(); ?> >
-<?php wp_body_open(); ?>
-<h1>
-    آخرین لاین دفاعی قالب
-</h1>
-<?php wp_footer(); ?>
-</body>
-</html>
+<?php get_header() ?>
+    <div class="container">
+<!--    post until last post    -->
+        <?php if (have_posts()) : ?>
+            <?php while (have_posts()) : the_post(); ?>
+            <article>
+                <h2>
+                    <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+                        <?php the_excerpt(); ?>
+                    </a>
+                </h2>
+            </article>
+            <?php endwhile; ?>
+        <?php endif; ?>
+    </div>
+<?php get_footer() ?>
