@@ -27,6 +27,11 @@ function obock_setup() {
 		"flex-height"     => true,
 		"flex-width"     => true,
 	]);
+	// nav menus
+	register_nav_menus([
+		"primary" => __('منوی اصلی', 'obock'),
+		"footer" => __('منوی فوتر', 'obock')
+	]);
 }
 add_action("after_setup_theme", "obock_setup");
 
