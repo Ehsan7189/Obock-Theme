@@ -1,12 +1,18 @@
 <?php
+
+// safety lock
 if(!defined('ABSPATH')) {
 	exit;
 }
 
 function obock_setup() {
+	//languages
 	load_theme_textdomain('obock', get_template_directory() . '/languages');
-    add_theme_support('title-tag');
+    // Title
+	add_theme_support('title-tag');
+	// thumbnails
     add_theme_support('post-thumbnails');
+	// some html parts
     add_theme_support("html5",[
 		 'search-form',
 		 'gallery',
@@ -14,6 +20,7 @@ function obock_setup() {
 		 'style',
 		 'caption'
     ]);
+	// support custom logo
 	add_theme_support( "custom-logo", [
 		"width"      => 80,
 		"height"     => 240,
@@ -23,7 +30,9 @@ function obock_setup() {
 }
 add_action("after_setup_theme", "obock_setup");
 
+// obock styles
 function obock_scripts() {
+	// style.css
 	wp_enqueue_style(
 		'obock-style'
 		, get_stylesheet_uri()
