@@ -3,6 +3,6 @@ if(!defined('ABSPATH')) {
 	exit;
 }
 
-function obock_tyles() {
-	
+	function obock_setup() {
+
 }
