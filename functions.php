@@ -20,7 +20,5 @@ function obock_setup() {
 		"flex-height"     => true,
 		"flex-width"     => true,
 	]);
-
-
-
 }
+add_action("after_setup_theme", "obock_setup");
