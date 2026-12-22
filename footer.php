@@ -19,7 +19,7 @@
             ) );
             ?>
 		</nav>
-        <p class="copytight">
+        <p class="copyright">
 <!--         present year   -->
             &copy; <?= esc_html( gmdate( "Y")) ?>
 <!--            site name-->
