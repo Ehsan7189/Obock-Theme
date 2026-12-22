@@ -41,3 +41,5 @@ function obock_register_post_types() {
 		'supports'      => array( 'title', 'editor', 'excerpt', 'thumbnail' ),
 	) );
 }
+
+add_action( 'init', 'obock_register_post_types' );
