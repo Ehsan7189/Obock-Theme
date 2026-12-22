@@ -21,4 +21,23 @@ function obock_register_post_types() {
 		'show_in_rest'  => true,
 		'supports'      => array( 'title', 'editor', 'excerpt', 'thumbnail', 'page-attributes' ),
 	) );
+
+	register_post_type( 'obock_portfolio', array(
+		'labels'        => array(
+			'name'          => __( 'نمونه‌کارها', 'obock' ),
+			'singular_name' => __( 'نمونه‌کار', 'obock' ),
+			'add_new'       => __( 'افزودن', 'obock' ),
+			'add_new_item'  => __( 'افزودن نمونه‌کار جدید', 'obock' ),
+			'edit_item'     => __( 'ویرایش نمونه‌کار', 'obock' ),
+			'all_items'     => __( 'همه نمونه‌کارها', 'obock' ),
+			'not_found'     => __( 'موردی پیدا نشد.', 'obock' ),
+		),
+		'public'        => true,
+		'has_archive'   => 'portfolio',
+		'rewrite'       => array( 'slug' => 'portfolio' ),
+		'menu_icon'     => 'dashicons-portfolio',
+		'menu_position' => 6,
+		'show_in_rest'  => true,
+		'supports'      => array( 'title', 'editor', 'excerpt', 'thumbnail' ),
+	) );
 }
