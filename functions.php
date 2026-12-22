@@ -22,8 +22,8 @@ function obock_setup() {
     ]);
 	// support custom logo
 	add_theme_support( "custom-logo", [
-		"width"      => 80,
-		"height"     => 240,
+		"width"      => 240,
+		"height"     => 80,
 		"flex-height"     => true,
 		"flex-width"     => true,
 	]);
@@ -48,8 +48,9 @@ function obock_scripts() {
 	wp_enqueue_style(
 		'obock-main-style'
 		, get_stylesheet_directory_uri()."/assets/css/main-style.css",
-		[],
-		null
+		[]
+		,wp_get_theme()->get('Version')
+
 	);
 }
 
