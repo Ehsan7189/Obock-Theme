@@ -5,6 +5,8 @@ if(!defined('ABSPATH')) {
 	exit;
 }
 
+require_once get_template_directory() . "./inc/post-types.php";
+
 function obock_setup() {
 	//languages
 	load_theme_textdomain('obock', get_template_directory() . '/languages');
