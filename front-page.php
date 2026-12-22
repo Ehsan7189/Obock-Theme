@@ -34,5 +34,17 @@ $services = [
 ]
 
 ?>
-
+<section class="section">
+    <div class="container">
+        <h2 class="section-title"><?php esc_html_e( 'خدمات ما', 'obock' ); ?></h2>
+        <div class="grid grid-3">
+            <?php foreach ( $services as $service ) : ?>
+                <div class="card">
+                    <h3><?php echo esc_html( $service['title'] ); ?></h3>
+                    <p><?php echo esc_html( $service['text'] ); ?></p>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
 <?php get_footer()?>
