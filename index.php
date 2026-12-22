@@ -12,12 +12,12 @@
             </h1>
         <?php endif; ?>
         <!--    post until last post    -->
-        <?php if (have_posts()) : ?>
-            <?php while (have_posts()) : the_post(); ?>
             <div class="grid grid-3">
-                <?php get_template_part( 'template-parts/content', 'card' ); ?>
+                <?php if (have_posts()) : ?>
+                    <?php while (have_posts()) : the_post(); ?>
+                        <?php get_template_part( 'template-parts/content', 'card' ); ?>
+                    <?php endwhile; ?>
             </div>
-            <?php endwhile; ?>
     </div>
     <?php
     the_posts_pagination( array(
