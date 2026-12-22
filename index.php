@@ -14,7 +14,9 @@
         <!--    post until last post    -->
         <?php if (have_posts()) : ?>
             <?php while (have_posts()) : the_post(); ?>
+            <div class="grid grid-3">
                 <?php get_template_part( 'template-parts/content', 'card' ); ?>
+            </div>
             <?php endwhile; ?>
     </div>
     <?php
