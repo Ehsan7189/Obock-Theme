@@ -96,7 +96,7 @@ $reasons = array(
         <h2><?php esc_html_e( 'آماده‌ای سایتت را شروع کنیم؟', 'obock' ); ?></h2>
         <a class="btn" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">
             <?php esc_html_e( 'با ما تماس بگیر', 'obock' ); ?>
-        </a>t
+        </a>
     </div>
 </section>
 <?php get_footer()?>
