@@ -24,6 +24,9 @@
     ) );
     ?>
 
+<?php else : ?>
+    <p><?php esc_html_e( 'محتوایی پیدا نشد.', 'obock' ); ?></p>
+<?php endif; ?>
 
-        <?php endif; ?>
+
 <?php get_footer() ?>
