@@ -3,6 +3,8 @@
 
         <?php if ( is_home() && ! is_front_page() ) : ?>
             <h1 class="page-title"><?php single_post_title(); ?></h1>
+        <?php elseif ( is_post_type_archive() ) : ?>
+            <h1 class="page-title"><?php post_type_archive_title(); ?></h1>
         <?php elseif ( is_archive() ) : ?>
             <h1 class="page-title"><?php the_archive_title(); ?></h1>
         <?php elseif ( is_search() ) : ?>
