@@ -80,4 +80,13 @@ $reasons = array(
     </div>
 </section>
 
+
+<section class="cta">
+    <div class="container">
+        <h2><?php esc_html_e( 'آماده‌ای سایتت را شروع کنیم؟', 'obock' ); ?></h2>
+        <a class="btn" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">
+            <?php esc_html_e( 'با ما تماس بگیر', 'obock' ); ?>
+        </a>
+    </div>
+</section>
 <?php get_footer()?>
