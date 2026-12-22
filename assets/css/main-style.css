@@ -103,3 +103,116 @@ a {
 .site-footer .menu a {
     color: #d1d5db;
 }
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid var(--obock-main);
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--obock-main);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    color: var(--obock-main);
+}
+
+.btn-outline:hover {
+    background: var(--obock-main);
+    color: #fff;
+}
+
+body.home .site-main {
+    padding: 0;
+}
+
+.hero {
+    background: var(--obock-soft);
+    padding: 96px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 0 0 16px;
+    font-size: 2.5rem;
+    line-height: 1.4;
+}
+
+.hero p {
+    max-width: 640px;
+    margin: 0 auto 32px;
+    font-size: 1.125rem;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.section {
+    padding: 64px 0;
+}
+
+.section-soft {
+    background: var(--obock-soft);
+}
+
+.section-title {
+    margin: 0 0 40px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    gap: 24px;
+}
+
+.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    color: var(--obock-main);
+}
+
+.card p {
+    margin: 0;
+}
+
+.cta {
+    padding: 64px 0;
+    background: var(--obock-main);
+    color: #fff;
+    text-align: center;
+}
+
+.cta h2 {
+    margin: 0 0 24px;
+}
+
+.cta .btn {
+    background: #fff;
+    border-color: #fff;
+    color: var(--obock-main);
+}
