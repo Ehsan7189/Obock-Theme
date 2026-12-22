@@ -43,3 +43,8 @@ function obock_register_post_types() {
 }
 
 add_action( 'init', 'obock_register_post_types' );
+
+function obock_rewrite_flush() {
+	obock_register_post_types();
+	flush_rewrite_rules();
+}
