@@ -48,3 +48,5 @@ function obock_rewrite_flush() {
 	obock_register_post_types();
 	flush_rewrite_rules();
 }
+
+add_action( 'after_switch_theme', 'obock_rewrite_flush' );
