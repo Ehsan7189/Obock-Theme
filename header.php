@@ -22,7 +22,7 @@
             <?php endif; ?>
         </div>
 
-        <nav class="main-nav" aria-label="<?= esc_attr( 'منوی اصلی', 'obock' ); ?>">
+        <nav class="main-nav" aria-label="<?php esc_attr_e( 'منوی اصلی', 'obock' ); ?>">
 <!--            primary navigation bar-->
             <?php
             wp_nav_menu( array(
