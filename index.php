@@ -17,7 +17,10 @@
             <div class="grid grid-3">
                 <?php if (have_posts()) : ?>
                     <?php while (have_posts()) : the_post(); ?>
-                        <?php get_template_part( 'template-parts/content', 'card' ); ?>
+                        <?php
+                        $card_type = ( 'post' === get_post_type() ) ? 'card' : 'project';
+                        get_template_part( 'template-parts/content', $card_type );
+                        ?>
                     <?php endwhile; ?>
             </div>
     </div>
