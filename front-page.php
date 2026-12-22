@@ -64,4 +64,20 @@ $reasons = array(
         ),
 );
 ?>
+
+
+<section class="section section-soft">
+    <div class="container">
+        <h2 class="section-title"><?php esc_html_e( 'چرا Obock؟', 'obock' ); ?></h2>
+        <div class="grid grid-3">
+            <?php foreach ( $reasons as $reason ) : ?>
+                <div class="card">
+                    <h3><?php echo esc_html( $reason['title'] ); ?></h3>
+                    <p><?php echo esc_html( $reason['text'] ); ?></p>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+
 <?php get_footer()?>
