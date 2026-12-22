@@ -1,5 +1,16 @@
 <?php get_header() ?>
     <div class="container">
+
+        <?php if ( is_home() && ! is_front_page() ) : ?>
+            <h1 class="page-title"><?php single_post_title(); ?></h1>
+        <?php elseif ( is_archive() ) : ?>
+            <h1 class="page-title"><?php the_archive_title(); ?></h1>
+        <?php elseif ( is_search() ) : ?>
+            <h1 class="page-title">
+                <?php esc_html_e( 'نتایج جستجو برای:', 'obock' ); ?>
+                <?php echo esc_html( get_search_query() ); ?>
+            </h1>
+        <?php endif; ?>
 <!--    post until last post    -->
         <?php if (have_posts()) : ?>
             <?php while (have_posts()) : the_post(); ?>
