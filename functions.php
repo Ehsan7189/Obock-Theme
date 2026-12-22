@@ -44,6 +44,13 @@ function obock_scripts() {
 		,[]
 		,wp_get_theme()->get('Version')
 	);
+	// main style
+	wp_enqueue_style(
+		'obock-main-style'
+		, get_stylesheet_directory_uri()."/assets/css/main-style.css",
+		[],
+		null
+	);
 }
 
 add_action("wp_enqueue_scripts", "obock_scripts");
