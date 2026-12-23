@@ -19,6 +19,13 @@ function obock_normalize_digits($text) {
 	$text = str_replace( $persian, $english, $text );
 	return str_replace( $arabic, $english, $text );
 }
-function obock_redirect_with_status() {
+function obock_redirect_with_status($status) {
+	$back = wp_get_referer();
+	if ( ! $back ) {
+		$back = home_url( '/contact/' );
+	}
+	$back = remove_query_arg( 'obock_status', $back );
 
+	wp_safe_redirect( add_query_arg( 'obock_status', $status, $back ) );
+	exit;
 }
