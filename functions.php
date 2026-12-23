@@ -6,6 +6,7 @@ if(!defined('ABSPATH')) {
 }
 
 require_once get_template_directory() . '/inc/post-types.php';
+require_once get_template_directory() . '/inc/contact-form.php';
 
 function obock_setup() {
 	//languages
