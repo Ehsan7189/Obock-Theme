@@ -25,6 +25,21 @@ $services = new WP_Query( array(
 ) );
 ?>
 
+<?php if ( $services->have_posts() ) : ?>
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title"><?php esc_html_e( 'خدمات ما', 'obock' ); ?></h2>
+            <div class="grid grid-3">
+                <?php while ( $services->have_posts() ) : $services->the_post(); ?>
+                    <?php get_template_part( 'template-parts/content', 'project' ); ?>
+                <?php endwhile; ?>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+<?php wp_reset_postdata(); ?>
+
+
 <?php
 
 $reasons = array(
