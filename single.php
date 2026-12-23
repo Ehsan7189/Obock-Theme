@@ -7,7 +7,9 @@
 
 		<header class="entry-header">
 			<h1 class="entry-title"><?php the_title(); ?></h1>
-			<p class="post-meta"><?php echo esc_html( get_the_date() ); ?></p>
+            <?php if ( 'post' === get_post_type() ) : ?>
+                <p class="post-meta"><?php echo esc_html( get_the_date() ); ?></p>
+            <?php endif; ?>
 		</header>
 
 		<?php if ( has_post_thumbnail() ) : ?>
