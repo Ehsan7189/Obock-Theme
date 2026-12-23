@@ -46,6 +46,27 @@ $projects = new WP_Query( array(
 ) );
 ?>
 
+
+<?php if ( $projects->have_posts() ) : ?>
+    <section class="section section-soft">
+        <div class="container">
+            <h2 class="section-title"><?php esc_html_e( 'نمونه‌کارهای اخیر', 'obock' ); ?></h2>
+            <div class="grid grid-3">
+                <?php while ( $projects->have_posts() ) : $projects->the_post(); ?>
+                    <?php get_template_part( 'template-parts/content', 'project' ); ?>
+                <?php endwhile; ?>
+            </div>
+            <div class="section-footer">
+                <a class="btn btn-primary" href="<?php echo esc_url( get_post_type_archive_link( 'obock_portfolio' ) ); ?>">
+                    <?php esc_html_e( 'مشاهده همه نمونه‌کارها', 'obock' ); ?>
+                </a>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+<?php wp_reset_postdata(); ?>
+
+
 <?php
 
 $reasons = array(
