@@ -11,4 +11,6 @@ function obock_project_types() {
 	);
 }
 
-
+function obock_normalize_digits() {
+	
+}
