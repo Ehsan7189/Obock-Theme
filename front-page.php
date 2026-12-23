@@ -39,6 +39,12 @@ $services = new WP_Query( array(
 <?php endif; ?>
 <?php wp_reset_postdata(); ?>
 
+<?php
+$projects = new WP_Query( array(
+        'post_type'      => 'obock_portfolio',
+        'posts_per_page' => 3,
+) );
+?>
 
 <?php
 
