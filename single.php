@@ -26,12 +26,14 @@
 	</article>
 
 
-		<?php
-		the_post_navigation( array(
-			'prev_text' => __( 'مطلب قبلی: %title', 'obock' ),
-			'next_text' => __( 'مطلب بعدی: %title', 'obock' ),
-		) );
-		?>
+        <?php if ( 'post' === get_post_type() ) : ?>
+            <?php
+            the_post_navigation( array(
+                    'prev_text' => __( 'مطلب قبلی: %title', 'obock' ),
+                    'next_text' => __( 'مطلب بعدی: %title', 'obock' ),
+            ) );
+            ?>
+        <?php endif; ?>
 
 	<?php endwhile; ?>
 </div>
