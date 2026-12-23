@@ -40,6 +40,23 @@ function obock_register_post_types() {
 		'show_in_rest'  => true,
 		'supports'      => array( 'title', 'editor', 'excerpt', 'thumbnail' ),
 	) );
+
+	register_post_type( 'obock_request', array(
+		'labels'        => array(
+			'name'          => __( 'درخواست‌ها', 'obock' ),
+			'singular_name' => __( 'درخواست', 'obock' ),
+			'all_items'     => __( 'همه درخواست‌ها', 'obock' ),
+			'edit_item'     => __( 'مشاهده درخواست', 'obock' ),
+			'not_found'     => __( 'هنوز درخواستی ثبت نشده.', 'obock' ),
+		),
+		'public'        => false,
+		'show_ui'       => true,
+		'menu_icon'     => 'dashicons-email',
+		'menu_position' => 7,
+		'supports'      => array( 'title', 'editor' ),
+		'capabilities'  => array( 'create_posts' => 'do_not_allow' ),
+		'map_meta_cap'  => true,
+	) );
 }
 
 add_action( 'init', 'obock_register_post_types' );
