@@ -92,5 +92,5 @@ function obock_handle_contact_form() {
 	obock_redirect_with_status( 'sent' );
 };
 
-add_action( 'admin_post_nopriv_obock_contact', 'obock_handle_contact_form' )
+add_action( 'admin_post_nopriv_obock_contact', 'obock_handle_contact_form' );
 add_action( 'admin_post_obock_contact', 'obock_handle_contact_form' );
