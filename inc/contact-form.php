@@ -93,3 +93,4 @@ function obock_handle_contact_form() {
 };
 
 add_action( 'admin_post_nopriv_obock_contact', 'obock_handle_contact_form' )
+add_action( 'admin_post_obock_contact', 'obock_handle_contact_form' );
