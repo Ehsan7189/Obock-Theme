@@ -14,7 +14,7 @@ function obock_setup() {
 	add_theme_support('title-tag');
 	// thumbnails
     add_theme_support('post-thumbnails');
-	// some html parts
+	// some HTML parts
     add_theme_support("html5",[
 		 'search-form',
 		 'gallery',
