@@ -19,3 +19,6 @@ function obock_normalize_digits($text) {
 	$text = str_replace( $persian, $english, $text );
 	return str_replace( $arabic, $english, $text );
 }
+function obock_redirect_with_status() {
+
+}
