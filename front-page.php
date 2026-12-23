@@ -16,7 +16,14 @@
 		</div>
 	</div>
 </section>
-
+<?php
+$services = new WP_Query( array(
+        'post_type'      => 'obock_service',
+        'posts_per_page' => 6,
+        'orderby'        => 'menu_order',
+        'order'          => 'ASC',
+) );
+?>
 
 <?php
 
