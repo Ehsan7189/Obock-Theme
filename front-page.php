@@ -16,39 +16,6 @@
 		</div>
 	</div>
 </section>
-<?php
-// services arr
-$services = [
-        array(
-                'title' => __( 'طراحی سایت شرکتی', 'obock' ),
-                'text'  => __( 'سایتی حرفه‌ای که کسب‌وکار شما را درست معرفی می‌کند.', 'obock' ),
-        ),
-
-        array(
-                'title' => __( 'طراحی سایت فروشگاهی', 'obock' ),
-                'text'  => __( 'فروشگاه آنلاین سریع و ساده برای فروش محصولاتتان.', 'obock' ),
-        ),
-
-        array(
-                'title' => __( 'پشتیبانی و به‌روزرسانی', 'obock' ),
-                'text'  => __( 'بعد از تحویل هم کنار شما هستیم.', 'obock' ),
-        )
-]
-
-?>
-<section class="section">
-    <div class="container">
-        <h2 class="section-title"><?php esc_html_e( 'خدمات ما', 'obock' ); ?></h2>
-        <div class="grid grid-3">
-            <?php foreach ( $services as $service ) : ?>
-                <div class="card">
-                    <h3><?php echo esc_html( $service['title'] ); ?></h3>
-                    <p><?php echo esc_html( $service['text'] ); ?></p>
-                </div>
-            <?php endforeach; ?>
-        </div>
-    </div>
-</section>
 
 
 <?php
