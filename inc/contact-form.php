@@ -11,6 +11,11 @@ function obock_project_types() {
 	);
 }
 
-function obock_normalize_digits() {
-	
+function obock_normalize_digits($text) {
+	$persian = array( '۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹' );
+	$arabic  = array( '٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩' );
+	$english = array( '0', '1', '2', '3', '4', '5', '6', '7', '8', '9' );
+
+	$text = str_replace( $persian, $english, $text );
+	return str_replace( $arabic, $english, $text );
 }
